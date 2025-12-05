@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>La Boîte des Secrets</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="hidden-eye-container">
+    <div class="hidden-eye"></div>
+  </div>
+
+  <div class="neon-scan"></div>
+
+
+  <header class="site-header">
+    <div class="logo">
+      <span class="logo-box">📦</span>
+      <span class="logo-text">La Boîte des Secrets</span>
+    </div>
+    <nav class="main-nav">
+      <a href="#concept">Concept</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#temoignages">Témoignages</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <!-- Section d'accueil / Hero -->
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Une simple boîte.<br><span class="highlight">Des secrets infinis.</span></h1>
+        <p>
+          La Boîte des Secrets est un objet mystérieux : plus vous la regardez, plus elle semble vous observer en retour.
+          Certains disent qu'elle renferme un ancien esprit… mais ce ne sont sûrement que des rumeurs.
+        </p>
+        
+        <p class="hidden-text">
+          Certaines lettres brillent plus que d'autres...
+          <span class="secret-letters" data-secret="Chut… vous êtes sur la bonne voie.">C<span class="highlight-letter">e</span>rtaines lettres br<span class="highlight-letter">i</span>llent plus que d'autres...</span>
+        </p>
+        
+        <button class="hero-button" id="btn-decouvrir">
+          Découvrir le secret
+        </button>
+        <p class="hint">
+          <span data-secret="true">🐍 Cliquez sur la boîte pour entrer le code secret</span>
+        </p>
+
+        <div class="secret-6-hint" style="display: none; margin: 15px 0; padding: 10px; background: rgba(100, 200, 255, 0.15); border-left: 3px solid #6cf0ff; border-radius: 4px; font-size: 0.9em; color: #aef0ff;">
+          Mode déverrouillé ! Vous avez découvert le code...
+        </div>
+
+        <p class="secret-7-clickable" style="cursor: pointer; text-decoration: underline dotted; color: #ffd9b3; transition: all 0.3s ease;">
+          🎯 Certains disent qu'il y a <span class="click-counter" style="font-weight: bold; color: #ffb366;">[0/7 clics]</span> à découvrir ici...
+        </p>
+        <div id="secret-7-reward" style="display: none; margin: 15px 0; padding: 15px; background: linear-gradient(135deg, rgba(255, 182, 193, 0.3), rgba(255, 100, 150, 0.3)); border: 2px solid rgba(255, 150, 200, 0.8); border-radius: 8px; animation: revealSection 0.8s ease-out;">
+          Secret déverrouillé ! Tu as le cœur pur et patient. Un vrai chercheur de secrets... 🌟
+        </div>
+
+        <p class="secret-8-hoverable" style="cursor: pointer; position: relative; color: #d9c9ff; transition: all 0.3s ease;">
+          ⏳ Reste ici... <span class="hover-timer" style="font-size: 0.8em; opacity: 0.6;"></span>
+        </p>
+        <div id="secret-8-reward" style="display: none; margin: 15px 0; padding: 15px; background: linear-gradient(135deg, rgba(138, 43, 226, 0.3), rgba(72, 209, 204, 0.3)); border: 2px dashed rgba(138, 43, 226, 0.8); border-radius: 8px; animation: revealSection 0.8s ease-out;">
+          Patience récompensée ! Tu as trouvé un petit trésor pour les âmes patientes. Bravo ! 🎭
+        </div>
+        
+        <div id="codeForm" class="code-form" style="display: none;">
+          <input type="text" id="codeInput" class="code-input" placeholder="Entrez le code secret..." autocomplete="off">
+          <button type="submit" class="code-submit">Soumettre</button>
+        </div>
+        
+        <div id="codeMessage" class="code-message" style="display: none;"></div>
+      </div>
+
+      <div class="hero-box mouse-reactive magic-particles-container">
+        <div class="box-lid"></div>
+        <div class="box-body">
+          <div class="box-glow"></div>
+          <div class="mystic-fume mystic-fume-1"></div>
+          <div class="mystic-fume mystic-fume-2"></div>
+        </div>
+        <div class="magic-particle magic-particle-1" style="left: 20px; top: 40px;"></div>
+        <div class="magic-particle magic-particle-2" style="right: 30px; top: 60px;"></div>
+        <div class="magic-particle magic-particle-3" style="left: 50%; top: 80px;"></div>
+        <div class="box-shadow-alive"></div>
+        <p class="box-caption">Quelque chose bouge à l'intérieur…</p>
+      </div>
+    </section>
+
+    <section id="concept" class="section">
+      <h2>Le concept</h2>
+      <p>
+        Notre boîte n’est pas un simple objet décoratif. Elle réagit à votre curiosité, à vos gestes, et même à votre clavier.
+        Chaque détail du site pourrait être un indice. Ou pas.
+      </p>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Observer</h3>
+          <p>Parcourez la page, explorez les sections, laissez vos yeux s’habituer à l’obscurité de nos secrets.</p>
+        </article>
+        <article class="card">
+          <h3>Déchiffrer</h3>
+          <p>Des indices se cachent partout : dans les textes, les symboles, peut-être même dans les touches que vous pressez.</p>
+        </article>
+        <article class="card">
+          <h3>Déclencher</h3>
+          <p>
+            Un certain enchaînement d’actions pourrait <strong>déverrouiller</strong> quelque chose.
+            Mais personne ne sait vraiment quoi… ni comment.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="galerie" class="section section-alt">
+      <h2>Galerie des Boîtes</h2>
+      <p>Chaque boîte possède sa propre personnalité. La vôtre trouvera-t-elle la vôtre&nbsp;?</p>
+
+      <div class="gallery">
+        <div class="gallery-item">
+          <div class="gallery-box gallery-box-1"></div>
+          <h3>Boîte Minuit</h3>
+          <p>Discrète, sombre, elle s’ouvre uniquement aux plus patients.</p>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-box gallery-box-2"></div>
+          <h3>Boîte Néon</h3>
+          <p>Elle adore la lumière, les couleurs vives… et les joueurs rapides.</p>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-box gallery-box-3"></div>
+          <h3>Boîte Pixel</h3>
+          <p>Elle a le goût des jeux rétro et des serpents carrés.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="temoignages" class="section">
+      <h2>Ils ont tenté de percer le secret…</h2>
+
+      <div class="testimonials">
+        <figure class="testimonial">
+          <blockquote>
+            “Je pensais visiter un simple site vitrine. Je suis resté 20 minutes à essayer de comprendre ce qu’il se passait.”
+          </blockquote>
+          <figcaption>— Alex, explorateur du web</figcaption>
+        </figure>
+
+        <figure class="testimonial">
+          <blockquote>
+            “J’ai entendu un bruit étrange quand j’ai appuyé sur quelques touches… Je ne suis pas sûr d’avoir tout vu.”
+          </blockquote>
+          <figcaption>— Lina, curieuse professionnelle</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-alt">
+      <h2>Questions fréquentes</h2>
+
+      <div class="faq-item">
+        <h3>Y a-t-il vraiment quelque chose de caché sur ce site&nbsp;?</h3>
+        <p>
+          Officiellement, non. Officieusement… nous n’avons reçu aucune plainte de serpent pour l’instant.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Dois-je faire quelque chose de particulier&nbsp;?</h3>
+        <p>
+          Profitez de la visite. Lisez, cliquez, expérimentez. Et si jamais une fenêtre inhabituelle apparaît…
+          respirez profondément et faites de votre mieux.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <section class="snake-section">
+    <h2 class="snake-title">🐍 Zone Interdite</h2>
+    <p class="snake-subtitle">
+      Vous avez déverrouillé quelque chose. Le serpent vous observe...
+      <br><strong>Commandes:</strong> Flèches ou WASD • Espace = Pause • R = Nouveau jeu
+    </p>
+    <canvas id="snakeCanvas" width="400" height="400">
+      Votre navigateur ne supporte pas le canvas.
+    </canvas>
+  </section>
+
+  <footer class="site-footer">
+    <p>© 2025 La Boîte des Secrets — Certains secrets ne demandent qu’à être trouvés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
